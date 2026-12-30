@@ -1,0 +1,16 @@
+# 秘密情報(APIキーなど)
+.env
+.env.*
+
+# 依存パッケージ・ビルド結果(3週目のVite + Reactで使う)
+node_modules/
+dist/
+
+# 非公開の資料(基本設計書・決定事項メモ。別フォルダに置くが、念のため)
+docs/
+決定事項メモ.md
+
+# OS・エディタ
+.DS_Store
+Thumbs.db
+.vscode/
